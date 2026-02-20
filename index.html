@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lista de Tarefas</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Lista de Tarefas</h1>
+
+      <form id="task-form">
+        <input id="task-input" type="text" placeholder="Digite uma nova tarefa" aria-label="Nova tarefa" />
+        <button type="submit">Adicionar</button>
+      </form>
+
+      <div id="feedback" class="feedback" aria-live="polite"></div>
+
+      <section>
+        <h2>Tarefas (<span id="count">0</span>)</h2>
+        <ul id="task-list"></ul>
+      </section>
+    </main>
+
+    <script src="js/script.js" defer></script>
+  </body>
+</html>
